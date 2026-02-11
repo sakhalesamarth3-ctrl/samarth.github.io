@@ -7,7 +7,7 @@
 
 # Main Page Setup
 
-title: title: Samarth Sakhale | Mechanical Engineering Portfolio
+title: Samarth Sakhale | Mechanical Engineering Portfolio
  # This is what shows up in the tab of the browser
 
 
@@ -16,7 +16,6 @@ title: title: Samarth Sakhale | Mechanical Engineering Portfolio
 name: Samarth Sakhale
 headline: headline: Mechanical Engineering Student | Design & Manufacturing Enthusiast
 description: >- # dont remove this line. this will ignore all new lines until the next section
-description: >-
   I am a B.Tech Mechanical Engineering student specializing in Design and Manufacturing, 
   with a strong interest in automotive engineering, CAD, and simulation-driven design. 
   I have hands-on experience with SolidWorks, manufacturing processes, and team-based 
@@ -24,19 +23,19 @@ description: >-
   functional designs through analysis, prototyping, and testing.
 
 # Place your profile image in /assets/images/profile-image/folder and edit the file name
-profile_image: profile_image: ./assets/images/profile-image/samarth.jpg
+profile_image: ./assets/images/profile-image/samarth.jpg
 
 
 # Link your resume
 # You can place your resume in assets/resume/{resume.pdf or add external link such as pdf saved in google drive 
-resume-url:"D:\Samarth_Bhagwan_Sakhale_Resume (1) (1).pdf" # or /assets/resume/resume.pdf
+resume-url: https://drive.google.com/file/d/1Kj0a-YQy2z50YkazmXSUWvIAGxKsAs_M/view?usp=sharing # or /assets/resume/resume.pdf
 
 
 # Set up external links - this will show up as small icons next to your name.
 
 external-links:    # input only your own url slug. The icons with missing entries will not appear.
   linkedin:    # https://www.linkedin.com/in/samarthsakhale
-  github:https://github.com/sakhalesamarth3-ctrl/samarth.github.io
+  github:  sakhalesamarth3-ctrl
 
 
 # Skills Section - Add the list of your Skills by categories/tools. The indentation for each level needs to be precise. 
